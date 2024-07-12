@@ -6,7 +6,7 @@ This is specifically design for rat brain, but you can find additional comments 
 Below is the page
 
 ## Introduction
-- [About Preprocessing]()
+- [About Preprocessing](https://github.com/Pessegir/ratbrainpreprocessing/wiki/Introduction)
 - [Prerequisites]()
 - [Software]()
 - [General Pipeline]()
