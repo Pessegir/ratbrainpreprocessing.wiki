@@ -2,17 +2,15 @@
 
 **Here, you can find necessary steps to prepare your mri data for analysis.**
 
-This is specifically design for the rat brain, but you can find additional comments on how to implement these for different small animals.
-Below is the page
+This is specifically designed for the rat brain, but you can find additional comments on how to implement these for different small animals.
+Contents:
 
 ## Introduction
 - [About Preprocessing](https://github.com/Pessegir/ratbrainpreprocessing/wiki/Introduction)
-- [Prerequisites]()
-- [Software]()
-- [General Pipeline]()
+- [Prerequisites](Introduction#prerequisites)
+- [Software](Introduction#software)
+- [General Pipeline](Introduction#general-pipeline)
 
 ## Registration
-- [Introduction](Home)
-- [Section 1](Section-1)
-- [Section 2](Section-2)
+*Step-by-step pages are coming soon.*
 

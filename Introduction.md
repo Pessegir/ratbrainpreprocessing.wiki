@@ -10,12 +10,12 @@ For small animals (e.g., rats), common preprocessing steps include bias correcti
 Despite the abundance of resources on human brain MRI preprocessing, similar guides for rats are rare. Therefore, this wiki page aims to provide a comprehensive tutorial on rat brain preprocessing steps, primarily using 3D Slicer along with other supporting software.
 
 
-##Prerequisites
+## Prerequisites
 
 - Basic understanding of MRI data
 - Basic software usage skills
 
-###Advanced Prerequisites
+### Advanced Prerequisites
 
 These are not required unless you want to use scripts instead of user interface.
 
@@ -25,7 +25,7 @@ These are not required unless you want to use scripts instead of user interface.
 ## Software
 
 - 3D Slicer
--- 3D Slicer ANTs registration extension
+  - 3D Slicer ANTs registration extension
 
 
 ## General Pipeline
